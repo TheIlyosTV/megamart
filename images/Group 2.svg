@@ -1,0 +1,10 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48.000000" height="48.000000" fill="none" customFrame="#000000">
+	<g id="Group 2">
+		<rect id="Rectangle 3" width="48.000000" height="48.000000" x="0.000000" y="0.000000" rx="10.000000" fill="rgb(243.436,248.527,250.75)" />
+		<g id="Group 1">
+			<line id="Line 4" x1="12" x2="38" y1="15.25" y2="15.25" stroke="rgb(0,142,204)" stroke-linecap="round" stroke-width="1.5" />
+			<line id="Line 5" x1="12" x2="30.90909" y1="24.25" y2="24.25" stroke="rgb(0,142,204)" stroke-linecap="round" stroke-width="1.5" />
+			<line id="Line 6" x1="12" x2="25" y1="33.25" y2="33.25" stroke="rgb(0,142,204)" stroke-linecap="round" stroke-width="1.5" />
+		</g>
+	</g>
+</svg>
